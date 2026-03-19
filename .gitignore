@@ -1,0 +1,18 @@
+# dependencies
+/node_modules
+
+# build artifacts
+/dist
+/build
+
+# misc
+npm-debug.log
+.DS_Store
+
+# IDE specific
+/.idea
+/.awcache
+/.vscode
+
+# Output
+/*_history.json

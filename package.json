@@ -1,0 +1,32 @@
+{
+  "name": "dinner-recommendation",
+  "version": "1.0.0",
+  "description": "This is the repository for keeping code in relation to my blog post comparing LLM with ML. Keep your eyes peeled on trentbowden.dev",
+  "homepage": "https://github.com/trentBowden/dinner-recommendation#readme",
+  "bugs": {
+    "url": "https://github.com/trentBowden/dinner-recommendation/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trentBowden/dinner-recommendation.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "gen:warmup": "node generator.ts --level warmup --days 30",
+    "gen:easy": "node generator.ts --level easy --days 60",
+    "gen:medium": "node generator.ts --level medium --days 90",
+    "gen:hard": "node generator.ts --level hard --days 180",
+    "gen:extrahard": "node generator.ts --level extrahard --days 900"
+  },
+  "dependencies": {
+    "date-fns": "^4.1.0",
+    "tsx": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  }
+}
